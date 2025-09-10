@@ -13,8 +13,8 @@ The best part of the script is its elegant design and the empty-field validation
 
 ## Features
 * Standard Features
-  * Guestbook (List, Write)
-  * Administrator (List, Delete)
+  * Guestbook (List, Post)
+  * Administrator (List, Read, Delete)
 * Disadvantages
 Despite all these, I believe the script is of good quality and very useful. I recommend that everyone optimize it for their own websites. Please, if anyone further develops this script, let me know so that our global information exchange will never be interrupted and we can all keep learning together.
 
