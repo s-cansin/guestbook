@@ -1,0 +1,36 @@
+====================================================================
+YEPİSYENİ ONLINE ZİYARETÇİ DEFTERİ/> http://www.yepisyeni.com
+====================================================================
+
+Merhaba sevgili asp dostları, İzmir’den hepinize selamlar ola!
+Sonunda ve en nihayetinde ilk scriptim ile karşınızdayım. Gerçi bundan önce de birçok script yazmıştım ama internette yayınladığım ikincisi bu.
+
+Telif: Scripti istediğiniz gibi düzenleyebilir ve kendi sitenize göre uyarlayabilirsiniz (Copyright yazısını silmemeniz dahilinde). Bu scripti parayla satmak ve izinsiz dağıtmak yasaktır, aksi takdirde şahısların hakkında yasal işlemlere başvurulacaktır. Scriptin her türlü yasal hakkı Samed Cansın’a yani bana aittir.
+
+Kullanımı: Bildiğiniz gibi bilgiler "database/guestbook.mdb" dosyasında saklı tutuluyor. Scriptin ikinci sürümünde küfür filtresi ve daha birçok kullanım eklemeyi düşünüyorum. Ayrıca admin klasöründeki guestbook.asp dosyasından ziyaretçi defterine mesaj bırakabilir, mevcut mesajları silebilir ve mesaj yazanların ip numaralarını görebilirsiniz.  
+Yönetim Paneli: Yönetim paneline girmek için administrator/guestbook.asp dosyasına girmeniz yeterli. O da zaten yapması gerekeni yapıyor ve sizi parola.asp adlı dosyaya yönlendiriyor. Admin şifreniz "admin". Size tavsiyem, parola.asp dosyasının 3. satırından işe başlayarak admin şifrenizi değiştirmenizdir (başka bir şey yok zaten).  
+Test: Çalışıp çalışmaması konusunda garanti veremem, herhangi bir sorunda bana mail atıp yardım isteyebilirsiniz. Ayrıca script gerçek tabanlı web ortamında test edilmiştir.  
+
+---
+Scriptin en güzel yanı ise şık olması ve asp ile boş alan kontrolü yapılması. Yani dosya boyutu da buna mukabil azdır. Ziyaretçileriniz mesajlarının içine renkli ve hareketli smiley’ler ekleyip duygularını daha hoş bir halde sitenize sunabiliyorlar.
+
+Kötü Yanları:
+- Mesaj yazma sayfasının biraz uzun sürüyor  
+- Flood ve küfür koruması yok  
+
+Tüm bunlara rağmen script bence kaliteli ve çok kullanışlı bir scripttir ve herkesin kendi web sitesine optimize etmesini tavsiye ederim. Lütfen eğer bu scripti geliştiren olursa bana da haber versin ki, global bilgi iletişimimizde hiç kopukluk olmasın, hepimiz bir şeyler öğrenelim.  
+
+Dahası da var: http://www.yepisyeni.com  
+
+Webmaster ve WAP servisleri (Wap browser, cep telefonu oyunları, cebinize oyunlar...), 3D wallpaper, kaliteli ve güncel teknoloji ve spor haberleri, yepisyeni.com yazı dizileri, DOWNLOAD, chat, güncel olan her şey ve kaliteli içerik...  
+
+=><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==><==
+Bana ulaşmak için:
+
+info@yepisyeni.com  
+administrator@yepisyeni.com  
+
+http://www.yepisyeni.com  
+by Samed Cansın  
+
+*Bu scripti her daim arkamda ve yardımcı olan canım anneme armağan ediyorum.
